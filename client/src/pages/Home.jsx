@@ -1,4 +1,5 @@
-import profileImage from "../assets/profile.jpg";
+
+import profileImage from "../assets/profile.webp";
 import { Link, useLocation } from "react-router-dom";
 
 // Home page component
@@ -49,12 +50,14 @@ function Home() {
 
         </div>
 
-        {/* Profile Photo */}
+        {/* Profile Photo - Performance Optimization */}
         <div className="hero-image">
           <img
             src={profileImage}
             alt="Andria Abella"
             className="profile-image"
+            loading="eager"
+            fetchPriority="high"
           />
         </div>
 

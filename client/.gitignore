@@ -44,3 +44,8 @@ lerna-debug.log*
 coverage/
 **/coverage/
 *.tmp
+
+# Cypress generated files
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/

@@ -1,9 +1,9 @@
 
 import { useState, useEffect } from "react";
 
-import portfolioImage from "../assets/project-portfolio.jpg";
-import photoViewerImage from "../assets/project-photo-viewer.jpg";
-import databaseImage from "../assets/project-database.jpg";
+import portfolioImage from "../assets/project-portfolio.webp";
+import photoViewerImage from "../assets/project-photo-viewer.webp";
+import databaseImage from "../assets/project-database.webp";
 
 // Use Render API in production and localhost in development
 const API_URL = `${
@@ -350,6 +350,8 @@ function Projects() {
               src={portfolioImage}
               alt="Web development and programming"
               className="project-image"
+              loading="lazy"
+              decoding="async"
             />
 
             <div className="project-number">01</div>
@@ -387,6 +389,8 @@ function Projects() {
               src={photoViewerImage}
               alt="Photo gallery"
               className="project-image"
+              loading="lazy"
+              decoding="async"
             />
 
             <div className="project-number">02</div>
@@ -423,6 +427,8 @@ function Projects() {
               src={databaseImage}
               alt="Database and technology"
               className="project-image"
+              loading="lazy"
+              decoding="async"
             />
 
             <div className="project-number">03</div>
